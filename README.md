@@ -1,6 +1,6 @@
 # Algoritmo di Erone in Java
 
-Questo è un piccolo progetto che riproduce in Java l'antico algoritmo di Erone (noto anche come metodo babilonese) per il calcolo approssimato della radice quadrata di un numero.
+Questo è un codice che riproduce in Java l'antico algoritmo di Erone (noto anche come metodo babilonese) per il calcolo approssimato della radice quadrata di un numero.
 
 Il programma presenta una classe chiamata Algoritmo, al cui interno sono presenti i metodi e le formule matematiche necessarie per l'operazione, e una classe Main che gestisce l'interfaccia da terminale.
 
